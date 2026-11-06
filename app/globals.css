@@ -1,0 +1,13 @@
+body {
+  max-width: 600px;
+  margin: 60px auto;
+  padding: 0 16px;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background: #fdf8f3;
+}
+
+h1 {
+  color: #b5546b;
+}

@@ -1,0 +1,16 @@
+# dependências
+/node_modules
+
+# Next.js
+/.next/
+/out/
+/build
+
+# variáveis de ambiente
+.env*
+
+# logs
+npm-debug.log*
+
+# sistema
+.DS_Store
