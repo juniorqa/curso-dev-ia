@@ -4,7 +4,7 @@ Instruções para agentes que trabalham neste repositório.
 
 ## Sobre o projeto
 
-Aplicação web para um casal organizar as contas e controlar os gastos da casa. Faz parte dos estudos do curso.dev, feitos com apoio de IA.
+Recriação do [TabNews](https://www.tabnews.com.br) como estudo do [curso.dev](https://curso.dev), feita com apoio de IA.
 
 - Branch principal: `main`
 - Idioma do conteúdo, dos commits e da comunicação: português do Brasil
@@ -44,4 +44,4 @@ Antes de considerar uma tarefa concluída, rode `npm run lint` e `npm run build`
 - Fixar versões exatas das dependências (`npm install --save-exact`).
 - Não atualizar a versão de dependências principais (como o Next.js) sem pedir antes.
 - Nunca commitar segredos nem arquivos `.env`.
-- Mensagens de commit em português.
+- Mensagens de commit em ingles usando convencao.
