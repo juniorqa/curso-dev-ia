@@ -7,7 +7,8 @@ Instruções para agentes que trabalham neste repositório.
 Recriação do [TabNews](https://www.tabnews.com.br) como estudo do [curso.dev](https://curso.dev), feita com apoio de IA.
 
 - Branch principal: `main`
-- Idioma do conteúdo, dos commits e da comunicação: português do Brasil
+- Idioma do conteúdo e da comunicação: português do Brasil
+- Idioma dos commits: inglês, seguindo Conventional Commits
 
 ## Stack
 
