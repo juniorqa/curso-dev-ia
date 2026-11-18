@@ -1,19 +1,21 @@
+import Confetti from "./confetti";
+
 export default function Home() {
   return (
     <main>
+      <Confetti />
       <h1>
-        Amor, vamos organizar nossas contas <span aria-hidden="true">❤️</span>
+        Página em construção <span aria-hidden="true">🚧</span>
       </h1>
       <p>
-        Vamos ajustar as nossas contas com calma e cuidado, levantando todos os
-        gastos que temos hoje.
+        Estamos construindo esta página como estudo do{" "}
+        <a href="https://curso.dev" target="_blank" rel="noopener noreferrer">
+          curso.dev
+        </a>
+        , usando IA, para recriar o TabNews.
       </p>
       <p>
-        Para isso, vou criar um aplicativo que vai nos ajudar a controlar os
-        nossos gastos juntos, de um jeito simples e claro.
-      </p>
-      <p>
-        Juntos a gente consegue! <span aria-hidden="true">💪</span>
+        Volte em breve! <span aria-hidden="true">🚀</span>
       </p>
     </main>
   );
