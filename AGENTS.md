@@ -45,4 +45,4 @@ Antes de considerar uma tarefa concluída, rode `npm run lint` e `npm run build`
 - Fixar versões exatas das dependências (`npm install --save-exact`).
 - Não atualizar a versão de dependências principais (como o Next.js) sem pedir antes.
 - Nunca commitar segredos nem arquivos `.env`.
-- Mensagens de commit em ingles usando convencao.
+- Mensagens de commit em inglês, no padrão [Conventional Commits](https://www.conventionalcommits.org): `<tipo>: <descrição>`, com tipo em minúsculas (`feat`, `fix`, `docs`, `chore`, `refactor`, `perf`, `style`, `test`) e descrição no imperativo, sem ponto final. Exemplo: `feat: add confetti animation to home page`.
