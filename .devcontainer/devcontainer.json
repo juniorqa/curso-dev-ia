@@ -1,0 +1,5 @@
+{
+  "name": "curso-dev-ia",
+  "image": "mcr.microsoft.com/devcontainers/universal:2",
+  "postCreateCommand": "npm install && bash .devcontainer/setup-chrome-mcp.sh"
+}
