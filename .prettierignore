@@ -1,0 +1,14 @@
+# dependências e build
+node_modules
+.next
+out
+build
+
+# arquivos gerados
+package-lock.json
+skills-lock.json
+next-env.d.ts
+
+# skills e configurações de agentes
+.agents
+.claude

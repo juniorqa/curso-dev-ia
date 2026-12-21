@@ -1,4 +1,4 @@
-import Confetti from "./confetti";
+import Confetti from './confetti';
 
 export default function Home() {
   return (
@@ -8,7 +8,7 @@ export default function Home() {
         Página em construção <span aria-hidden="true">🚧</span>
       </h1>
       <p>
-        Estamos construindo esta página como estudo do{" "}
+        Estamos construindo esta página como estudo do{' '}
         <a href="https://curso.dev" target="_blank" rel="noopener noreferrer">
           curso.dev
         </a>
