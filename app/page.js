@@ -5,7 +5,7 @@ export default function Home() {
     <main>
       <Confetti />
       <h1>
-        Página em manutenção <span aria-hidden="true">🚧</span>
+        Página em construção <span aria-hidden="true">🚧</span>
       </h1>
       <p>
         Estamos construindo esta página como estudo do{' '}
